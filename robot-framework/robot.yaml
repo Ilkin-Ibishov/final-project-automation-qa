@@ -1,0 +1,51 @@
+# Robot Framework Configuration for QA Automation Final Project
+# Configuration file for Robot Framework test execution
+
+# Output directory for test results
+outputdir: results
+
+# Log file settings
+log: results/log.html
+report: results/report.html
+xunit: results/junit.xml
+
+# Test execution settings
+include: *
+exclude: none
+
+# Variable files
+variablefile: resources/variables.robot
+
+# Resource files
+resource: resources/common.robot
+resource: resources/locators.robot
+
+# Library paths
+library: SeleniumLibrary
+library: RequestsLibrary
+library: DateTime
+
+# Test timeout settings
+timeout: 30s
+
+# Screenshot settings
+screenshot: results/screenshots
+
+# Console output settings
+console: verbose
+consolecolors: off
+
+# Tag settings
+include: positive
+exclude: skip
+
+# Parallel execution settings
+processes: 1
+
+# Metadata
+metadata: QA Automation Final Project
+metadata: Student: Ilkin Ibishov
+metadata: Course: Devhub Academy
+metadata: Target: automationexercise.com
+metadata: Framework: Robot Framework
+metadata: Date: August 2025 
